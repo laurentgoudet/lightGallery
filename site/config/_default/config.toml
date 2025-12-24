@@ -1,13 +1,15 @@
 baseurl = "https://www.lightgalleryjs.com/"
 disableAliases = true
 disableHugoGeneratorInject = true
-disableKinds = ["taxonomy", "taxonomyTerm"]
+disableKinds = ["taxonomy"]
 enableEmoji = true
 enableGitInfo = true
 enableRobotsTXT = true
 languageCode = "en-US"
-paginate = 20
 rssLimit = 10
+
+[pagination]
+pagerSize = 20
 
 # add redirects/headers
 [outputs]
@@ -91,4 +93,4 @@ notAlternative = true
 
 [security]
   [security.exec]
-    allow = ['^dart-sass-embedded$', '^go$', '^npx$', '^postcss$', '^babel$']
+    allow = ['^dart-sass-embedded$', '^go$', '^npx$', '^postcss$', '^babel$', '^git$']
